@@ -5,6 +5,7 @@
   --muted:rgba(255,255,255,.72);
   --muted2:rgba(255,255,255,.55);
   --card:rgba(255,255,255,.06);
+  --card2:rgba(255,255,255,.12);
   --border:rgba(255,255,255,.12);
   --shadow:0 22px 65px rgba(0,0,0,.45);
   --brand:#fb7185;
@@ -20,6 +21,7 @@
     --muted:rgba(12,18,33,.72);
     --muted2:rgba(12,18,33,.55);
     --card:rgba(12,18,33,.04);
+    --card2:rgba(12,18,33,.08);
     --border:rgba(12,18,33,.10);
     --shadow:0 18px 45px rgba(10,18,30,.12);
     --brand:#e11d48;
@@ -118,3 +120,48 @@ h1{font-size:44px; line-height:1.05; margin:12px 0 10px; letter-spacing:-.7px}
 .small{font-size:13px; color:var(--muted2)}
 .kbd{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   font-size:12px; padding:2px 6px; border-radius:8px; border:1px solid var(--border); background:rgba(255,255,255,.06)}
+
+/* --- i18n: language switcher, suggestion bar, RTL --- */
+.topbar .row{flex-wrap:wrap}
+.langSwitch{position:relative; margin-left:6px; flex:0 0 auto}
+.langSwitch summary{
+  list-style:none;
+  cursor:pointer;
+  display:inline-flex; align-items:center; gap:6px;
+  color:var(--muted); font-size:14px;
+  padding:6px 10px; border-radius:999px;
+  border:1px solid var(--border); background:var(--card);
+}
+.langSwitch summary::-webkit-details-marker{display:none}
+.langSwitch summary:hover{background:var(--card2); color:var(--text)}
+.langSwitch svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:1.6}
+.langMenu{
+  position:absolute; right:0; top:calc(100% + 8px);
+  min-width:170px; z-index:60;
+  display:grid; gap:2px; padding:8px;
+  border-radius:14px; border:1px solid var(--border);
+  background:var(--bg1); box-shadow:var(--shadow);
+}
+.langMenu a{
+  text-decoration:none; color:var(--muted); font-size:14px;
+  padding:7px 10px; border-radius:9px; white-space:nowrap;
+}
+.langMenu a:hover{background:var(--card); color:var(--text)}
+.langMenu a[aria-current="page"]{color:var(--text); font-weight:650; background:var(--card2)}
+
+.btnSmall{padding:6px 10px; font-size:13px; border-radius:10px; font-weight:600}
+.langSuggest{
+  display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+  padding:10px 18px; font-size:14px; color:var(--text);
+  background:linear-gradient(90deg, rgba(110,231,255,.14), rgba(167,139,250,.14));
+  border-bottom:1px solid var(--border);
+}
+.langSuggest[hidden]{display:none}
+.langSuggest button{font:inherit; cursor:pointer}
+
+[dir="rtl"] .nav{margin-left:0; margin-right:auto}
+[dir="rtl"] .langSwitch{margin-left:0; margin-right:6px}
+[dir="rtl"] .langMenu{right:auto; left:0}
+[dir="rtl"] code, [dir="rtl"] .kbd{direction:ltr; unicode-bidi:isolate; display:inline-block}
+[dir="rtl"] .skip{left:auto; right:12px}
+[dir="rtl"] .figcap, [dir="rtl"] .faq summary{text-align:right}
