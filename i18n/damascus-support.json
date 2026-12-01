@@ -579,49 +579,54 @@
   "caption_cues": [
     [
       "00:00:00.000",
-      "00:00:08.000"
+      "00:00:06.500"
     ],
     [
-      "00:00:08.000",
-      "00:00:16.000"
+      "00:00:06.500",
+      "00:00:14.500"
     ],
     [
-      "00:00:16.000",
-      "00:00:24.000"
+      "00:00:14.500",
+      "00:00:20.500"
     ],
     [
-      "00:00:24.000",
-      "00:00:32.000"
+      "00:00:20.500",
+      "00:00:28.500"
     ],
     [
-      "00:00:32.000",
-      "00:00:40.000"
+      "00:00:28.500",
+      "00:00:35.500"
     ],
     [
-      "00:00:40.000",
-      "00:00:48.000"
+      "00:00:35.500",
+      "00:00:47.500"
     ],
     [
-      "00:00:48.000",
-      "00:00:56.000"
+      "00:00:47.500",
+      "00:00:51.500"
     ],
     [
-      "00:00:56.000",
-      "00:01:04.000"
+      "00:00:51.500",
+      "00:01:00.600"
     ],
     [
-      "00:01:04.000",
-      "00:01:10.000"
+      "00:01:00.600",
+      "00:01:07.000"
+    ],
+    [
+      "00:01:07.000",
+      "00:01:11.400"
     ]
   ],
   "captions": {
     "en": [
       "Stack your layers — set width, thickness and layer count.",
       "Fold and stack — the pattern preview updates live.",
+      "Walk the forge — press, chamfer and fold, step by step.",
+      "Compare 2×2 stacking arrangements and apply.",
       "Cut at an angle, pick the sections, assemble.",
       "Browse variants side by side — apply the best one.",
       "Save recipes with thumbnails to your local library.",
-      "New in 1.1.0 — a Help tab with interactive 3D scenes.",
       "See how each forging step works in 3D.",
       "Angled cut and assemble, explained in 3D.",
       "Damascus Maker — offline, no account, no ads."
@@ -629,10 +634,11 @@
     "de": [
       "Staple deine Lagen — Breite, Dicke und Lagenzahl einstellen.",
       "Falten und stapeln — die Mustervorschau aktualisiert sich live.",
+      "Die Schmiede durchlaufen — pressen, anfassten und falten, Schritt für Schritt.",
+      "2×2-Stapelanordnungen vergleichen und übernehmen.",
       "Im Winkel schneiden, Abschnitte wählen, zusammensetzen.",
       "Varianten nebeneinander vergleichen — die beste übernehmen.",
       "Rezepte mit Vorschaubildern in deiner lokalen Bibliothek speichern.",
-      "Neu in 1.1.0 — ein Hilfe-Tab mit interaktiven 3D-Szenen.",
       "Sieh in 3D, wie jeder Schmiedeschritt funktioniert.",
       "Schrägschnitt und Zusammenbau, in 3D erklärt.",
       "Damascus Maker — offline, ohne Konto, ohne Werbung."
@@ -640,10 +646,11 @@
     "fr": [
       "Empilez vos couches — réglez largeur, épaisseur et nombre de couches.",
       "Pliez et empilez — l'aperçu du motif se met à jour en direct.",
+      "Parcourez la forge — presser, chanfreiner et plier, étape par étape.",
+      "Comparez les arrangements d'empilement 2×2 et appliquez.",
       "Coupez en biais, choisissez les sections, assemblez.",
       "Comparez les variantes côte à côte — appliquez la meilleure.",
       "Enregistrez vos recettes avec miniatures dans votre bibliothèque locale.",
-      "Nouveau en 1.1.0 — un onglet Aide avec des scènes 3D interactives.",
       "Voyez en 3D comment chaque étape de forge fonctionne.",
       "Coupe en biais et assemblage, expliqués en 3D.",
       "Damascus Maker — hors ligne, sans compte, sans pub."
@@ -651,10 +658,11 @@
     "es": [
       "Apila tus capas — ajusta ancho, grosor y número de capas.",
       "Pliega y apila — la vista previa del patrón se actualiza en vivo.",
+      "Recorre la forja — prensar, achaflanar y plegar, paso a paso.",
+      "Compara las disposiciones de apilado 2×2 y aplica.",
       "Corta en ángulo, elige las secciones y ensambla.",
       "Compara variantes lado a lado — aplica la mejor.",
       "Guarda recetas con miniaturas en tu biblioteca local.",
-      "Nuevo en 1.1.0 — una pestaña de Ayuda con escenas 3D interactivas.",
       "Mira en 3D cómo funciona cada paso de la forja.",
       "Corte en ángulo y ensamblaje, explicados en 3D.",
       "Damascus Maker — sin conexión, sin cuenta, sin anuncios."
@@ -662,10 +670,11 @@
     "ar": [
       "رصّ طبقاتك — اضبط العرض والسماكة وعدد الطبقات.",
       "اطوِ ورصّ — تتحدّث معاينة النمط مباشرة.",
+      "تجاوز خطوات الحدادة — الضغط والقشط والطي، خطوة بخطوة.",
+      "قارن ترتيبات التراص 2×2 وطبّق الأفضل.",
       "اقطع بزاوية، اختر المقاطع، جمّعها.",
       "قارن البدائل جنبًا إلى جنب — طبّق الأفضل.",
       "احفظ الوصفات مع صور مصغّرة في مكتبتك المحلية.",
-      "جديد في 1.1.0 — تبويب مساعدة بمشاهد ثلاثية الأبعاد تفاعلية.",
       "شاهد في ثلاثة أبعاد كيف يجري كل خطوة من خطوات صناعة الشفرة.",
       "القطع المائل والتجميع، مشروحة في ثلاثة أبعاد.",
       "Damascus Maker — دون اتصال، بلا حساب، بلا إعلانات."
@@ -673,10 +682,11 @@
     "ja": [
       "層を重ねる — 幅・厚み・枚数を設定します。",
       "折り返して重ねる — 模様のプレビューがリアルタイムで更新されます。",
+      "鍛冶の工程を順番に — 圧延・面取り・折り畳み。",
+      "2×2 の積み重ねパターンを比較して適用します。",
       "斜めに切断し、区画を選んで組み合わせます。",
       "バリエーションを並べて比較 — 最良のものを反映します。",
       "サムネイル付きでレシピをローカルライブラリに保存します。",
-      "1.1.0 の新機能 — インタラクティブな 3D シーンのヘルプタブ。",
       "鍛造の各ステップが 3D でどう動くかを見られます。",
       "斜め切断と組み立てを 3D で解説。",
       "Damascus Maker — オフライン、アカウント不要、広告なし。"
@@ -684,10 +694,11 @@
     "ko": [
       "층을 쌓으세요 — 폭, 두께, 층 수를 설정합니다.",
       "접어서 쌓기 — 패턴 미리보기가 실시간으로 업데이트됩니다.",
+      "단계별 대장간 과정 — 압연, 모서리 다듬기, 접기.",
+      "2×2 적층 배열을 비교하고 적용합니다.",
       "비스듬히 잘라 구간을 고르고 조립합니다.",
       "변형을 나란히 비교 — 가장 좋은 것을 적용하세요.",
       "썸네일과 함께 레시피를 로컬 라이브러리에 저장합니다.",
-      "1.1.0의 새 기능 — 인터랙티브 3D 장면이 있는 도움말 탭.",
       "단조의 각 단계가 3D에서 어떻게 작동하는지 확인하세요.",
       "비스듬한 절단과 조립을 3D로 설명합니다.",
       "Damascus Maker — 오프라인, 계정 없음, 광고 없음."
