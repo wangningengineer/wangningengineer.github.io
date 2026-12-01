@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Damascus Maker — 다마스커스 패턴 디자인 및 미리보기 (iOS)</title>
-    <meta name="description" content="Damascus Maker은 렌더링된 미리보기로 다마스커스 스타일 패턴 레시피를 디자인하는 오프라인 iPhone/iPad 앱입니다. 변형 비교, 로컬 라이브러리 저장, PNG 내보내기, 담금질 표 참조를 지원합니다." />
+    <meta name="description" content="Damascus Maker은 라이브 미리보기로 다마스커스 스타일 패턴 레시피를 디자인하는 오프라인 iPhone/iPad 앱입니다. 변형 비교, 로컬 라이브러리 저장, PNG 내보내기, 3D 단계별 단조 해설, 담금질 표 참조를 지원합니다." />
     <link rel="canonical" href="https://wangningengineer.github.io/ko/damascus-maker/support.html" />
     <link rel="alternate" hreflang="en" href="https://wangningengineer.github.io/damascus-maker/support.html" />
     <link rel="alternate" hreflang="de" href="https://wangningengineer.github.io/de/damascus-maker/support.html" />
@@ -93,7 +93,7 @@
               <span>칼 제작자를 위한 패턴 디자인</span>
             </div>
             <h1>다마스커스 패턴을 디자인하고, 변형을 미리 보고, 깔끔한 PNG를 내보내세요.</h1>
-            <p class="lead">Damascus Maker은 렌더링된 미리보기로 다마스커스 스타일 패턴 “레시피”를 만들고 다듬는 패턴 디자인 도구입니다. 레시피를 한 단계씩 쌓고, 여러 변형을 비교하고, 가장 좋은 것을 디자인에 반영하고, 로컬 라이브러리에 저장한 뒤 고화질 PNG를 내보내 공유할 수 있습니다.</p>
+            <p class="lead">Damascus Maker은 렌더링된 미리보기로 다마스커스 스타일 패턴 “레시피”를 만들고 다듬는 패턴 디자인 도구입니다. 레시피를 한 단계씩 쌓고, 여러 변형을 비교하고, 가장 좋은 것을 디자인에 반영하고, 로컬 라이브러리에 저장한 뒤 고화질 PNG를 내보내 공유할 수 있습니다. 1.1.0의 새 기능: 단조의 각 단계를 인터랙티브 3D 장면으로 설명하는 도움말 탭이 추가되었습니다.</p>
 
             <div class="ctaRow" id="download">
               <a
@@ -151,6 +151,22 @@
             <h3>담금질 참조표</h3>
             <p>열처리 참조표를 내장해 작업대에서 빠르게 확인할 수 있습니다.</p>
           </div>
+          <div class="card" role="listitem">
+            <h3>3D로 기술 배우기</h3>
+            <p>새 기능: 도움말 탭에서 단조의 각 단계를 인터랙티브 3D 장면으로 설명합니다 — 드래그로 회전, 핀치로 확대/축소.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="section">
+        <h2>70초로 보는 Damascus Maker</h2>
+        <p>첫 층 쌓기부터 변형 비교, 패턴 내보내기까지의 전체 흐름입니다.</p>
+        <div style="text-align:center; margin-top:16px">
+          <video controls muted playsinline poster="../../damascus-maker/assets/dm-demo-poster.jpg" style="max-width:300px; width:100%; border-radius:16px; box-shadow:var(--shadow)">
+            <source src="../../damascus-maker/assets/dm-demo-110.mp4" type="video/mp4">
+            <track kind="captions" src="../../damascus-maker/assets/demo.ko.vtt" srclang="ko" label="한국어">
+            브라우저에서 임베디드 동영상을 지원하지 않습니다.
+          </video>
         </div>
       </section>
 
@@ -161,7 +177,7 @@
         <div class="split">
           <div class="figure">
             <img
-              src="../../damascus-maker/assets/dm-screenshot-wizard.png"
+              src="../../damascus-maker/assets/dm-shot-billet.webp"
               alt="디자인 작업 흐름 스크린샷"
               loading="lazy"
               onerror="this.style.display='none'"
@@ -203,7 +219,7 @@
         <div class="split" style="margin-top: 14px">
           <div class="figure">
             <img
-              src="../../damascus-maker/assets/dm-screenshot-variants.png"
+              src="../../damascus-maker/assets/dm-shot-variants.webp"
               alt="변형 비교 스크린샷"
               loading="lazy"
               onerror="this.style.display='none'"
@@ -212,12 +228,33 @@
           </div>
           <div class="figure">
             <img
-              src="../../damascus-maker/assets/dm-screenshot-library.png"
+              src="../../damascus-maker/assets/dm-shot-library.webp"
               alt="레시피 라이브러리 스크린샷"
               loading="lazy"
               onerror="this.style.display='none'"
             />
             <div class="figcap">스크린샷: 레시피 라이브러리</div>
+          </div>
+        </div>
+
+        <div class="split" style="margin-top: 14px">
+          <div class="figure">
+            <img
+              src="../../damascus-maker/assets/dm-shot-help3d.webp"
+              alt="도움말 탭 3D 장면 스크린샷"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="figcap">스크린샷: 도움말 탭 — 3D 장면</div>
+          </div>
+          <div class="figure">
+            <img
+              src="../../damascus-maker/assets/dm-shot-angled.webp"
+              alt="디자인 작업 흐름 스크린샷"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="figcap">스크린샷: 비스듬한 절단 + 조립</div>
           </div>
         </div>
 

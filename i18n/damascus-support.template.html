@@ -129,6 +129,22 @@
             <h3>{{f6t}}</h3>
             <p>{{f6d}}</p>
           </div>
+          <div class="card" role="listitem">
+            <h3>{{f7t}}</h3>
+            <p>{{f7d}}</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="section">
+        <h2>{{video_h2}}</h2>
+        <p>{{video_p}}</p>
+        <div style="text-align:center; margin-top:16px">
+          <video controls muted playsinline poster="{{base}}damascus-maker/assets/dm-demo-poster.jpg" style="max-width:300px; width:100%; border-radius:16px; box-shadow:var(--shadow)">
+            <source src="{{base}}damascus-maker/assets/dm-demo-110.mp4" type="video/mp4">
+            <track kind="captions" src="{{base}}damascus-maker/assets/demo.{{lang}}.vtt" srclang="{{lang}}" label="{{track_label}}">
+            {{video_fallback}}
+          </video>
         </div>
       </section>
 
@@ -139,7 +155,7 @@
         <div class="split">
           <div class="figure">
             <img
-              src="{{base}}damascus-maker/assets/dm-screenshot-wizard.png"
+              src="{{base}}damascus-maker/assets/dm-shot-billet.webp"
               alt="{{alt_wizard}}"
               loading="lazy"
               onerror="this.style.display='none'"
@@ -181,7 +197,7 @@
         <div class="split" style="margin-top: 14px">
           <div class="figure">
             <img
-              src="{{base}}damascus-maker/assets/dm-screenshot-variants.png"
+              src="{{base}}damascus-maker/assets/dm-shot-variants.webp"
               alt="{{alt_variants}}"
               loading="lazy"
               onerror="this.style.display='none'"
@@ -190,12 +206,33 @@
           </div>
           <div class="figure">
             <img
-              src="{{base}}damascus-maker/assets/dm-screenshot-library.png"
+              src="{{base}}damascus-maker/assets/dm-shot-library.webp"
               alt="{{alt_library}}"
               loading="lazy"
               onerror="this.style.display='none'"
             />
             <div class="figcap">{{fc3}}</div>
+          </div>
+        </div>
+
+        <div class="split" style="margin-top: 14px">
+          <div class="figure">
+            <img
+              src="{{base}}damascus-maker/assets/dm-shot-help3d.webp"
+              alt="{{alt_help3d}}"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="figcap">{{fc6}}</div>
+          </div>
+          <div class="figure">
+            <img
+              src="{{base}}damascus-maker/assets/dm-shot-angled.webp"
+              alt="{{alt_wizard}}"
+              loading="lazy"
+              onerror="this.style.display='none'"
+            />
+            <div class="figcap">{{fc7}}</div>
           </div>
         </div>
 

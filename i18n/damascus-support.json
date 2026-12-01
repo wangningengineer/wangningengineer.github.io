@@ -16,7 +16,7 @@
   "strings": {
     "en": {
       "title": "Damascus Maker — Design & Preview Damascus Patterns (iOS)",
-      "description": "Damascus Maker is an offline iPhone/iPad app to design Damascus-style pattern recipes with rendered previews, browse variants, save to a local library, export PNGs, and reference quench tables.",
+      "description": "Damascus Maker is an offline iPhone/iPad app to design Damascus-style pattern recipes with live previews, compare variants side by side, save to a local library, export PNGs, learn every forging step in interactive 3D, and reference quench tables.",
       "og_title": "Damascus Maker",
       "og_description": "Design and preview Damascus patterns. Browse variants, apply edits, save to a library, and export PNGs — offline-first.",
       "app_description": "Design and preview Damascus patterns. Browse variants, apply edits, save to a library, and export PNGs — offline-first.",
@@ -31,7 +31,7 @@
       "badge": "Offline • No account • No ads",
       "kicker2": "Pattern design for bladesmiths",
       "h1": "Design Damascus patterns. Preview variants. Export clean PNGs.",
-      "lead": "Damascus Maker is a pattern design tool that helps you create and iterate Damascus-style pattern “recipes” with rendered previews. Build a recipe step-by-step, browse multiple variants, apply the best one back into the design, save to a local library, and export/share a high-quality PNG.",
+      "lead": "Damascus Maker is a pattern design tool that helps you create and iterate Damascus-style pattern “recipes” with rendered previews. Build a recipe step-by-step, browse multiple variants, apply the best one back into the design, save to a local library, and export/share a high-quality PNG. New in 1.1.0: a Help tab that walks you through every forging step with interactive 3D scenes.",
       "cta_store": "View on the App Store",
       "cta_workflow": "See the workflow",
       "cta_contact": "Contact support",
@@ -83,11 +83,20 @@
       "p_download": "Install on iPhone or iPad.",
       "cta_open": "Open App Store",
       "cta_privacy": "Privacy policy",
-      "cta_home": "Site home"
+      "cta_home": "Site home",
+      "f7t": "Learn the craft in 3D",
+      "f7d": "New: the Help tab walks you through every forging step with interactive 3D scenes — drag to rotate, pinch to zoom.",
+      "video_h2": "See Damascus Maker in 70 seconds",
+      "video_p": "From stacking the first layers to comparing variants and exporting the pattern — the whole flow.",
+      "video_fallback": "Your browser does not support embedded video.",
+      "track_label": "English",
+      "fc6": "Screenshot: Help tab — 3D scene",
+      "alt_help3d": "Help tab 3D scene screenshot",
+      "fc7": "Screenshot: Angled cut + assemble"
     },
     "de": {
       "title": "Damascus Maker — Damaszener Muster entwerfen & als Vorschau ansehen (iOS)",
-      "description": "Damascus Maker ist eine Offline-App für iPhone/iPad zum Entwerfen von Rezepten für Damaszener Muster mit gerenderten Vorschauen, Varianten, lokaler Bibliothek, PNG-Export und Härtetabellen.",
+      "description": "Damascus Maker ist eine Offline-App für iPhone/iPad zum Entwerfen von Rezepten für Damaszener Muster mit Live-Vorschau, Variantenvergleich, lokaler Bibliothek, PNG-Export, interaktiven 3D-Erklärungen zu jedem Schmiedeschritt und Härtetabellen.",
       "og_title": "Damascus Maker",
       "og_description": "Damaszener Muster entwerfen und als Vorschau ansehen. Varianten vergleichen, Änderungen übernehmen, in einer Bibliothek speichern und PNGs exportieren — offline zuerst.",
       "app_description": "Damaszener Muster entwerfen und als Vorschau ansehen. Varianten vergleichen, Änderungen übernehmen, in einer Bibliothek speichern und PNGs exportieren — offline zuerst.",
@@ -102,7 +111,7 @@
       "badge": "Offline • Kein Konto • Keine Werbung",
       "kicker2": "Musterdesign für Klingen- und Messerschmiede",
       "h1": "Damaszener Muster entwerfen. Varianten vergleichen. Saubere PNGs exportieren.",
-      "lead": "Damascus Maker ist ein Werkzeug zum Musterentwurf, das Ihnen hilft, „Rezepte“ für Damaszener Muster mit gerenderten Vorschaubildern zu erstellen und zu verfeinern. Bauen Sie ein Rezept Schritt für Schritt auf, vergleichen Sie mehrere Varianten, übernehmen Sie die beste zurück in den Entwurf, speichern Sie in einer lokalen Bibliothek und exportieren/teilen Sie ein hochwertiges PNG.",
+      "lead": "Damascus Maker ist ein Werkzeug zum Musterentwurf, das Ihnen hilft, „Rezepte“ für Damaszener Muster mit gerenderten Vorschaubildern zu erstellen und zu verfeinern. Bauen Sie ein Rezept Schritt für Schritt auf, vergleichen Sie mehrere Varianten, übernehmen Sie die beste zurück in den Entwurf, speichern Sie in einer lokalen Bibliothek und exportieren/teilen Sie ein hochwertiges PNG. Neu in 1.1.0: ein Hilfe-Tab, der jeden Schmiedeschritt mit interaktiven 3D-Szenen erklärt.",
       "cta_store": "Im App Store ansehen",
       "cta_workflow": "Workflow ansehen",
       "cta_contact": "Support kontaktieren",
@@ -154,11 +163,20 @@
       "p_download": "Auf iPhone oder iPad installieren.",
       "cta_open": "App Store öffnen",
       "cta_privacy": "Datenschutz",
-      "cta_home": "Startseite"
+      "cta_home": "Startseite",
+      "f7t": "Das Handwerk in 3D lernen",
+      "f7d": "Neu: Der Hilfe-Tab erklärt jeden Schmiedeschritt mit interaktiven 3D-Szenen — drehen durch Ziehen, zoomen durch Pinch.",
+      "video_h2": "Damascus Maker in 70 Sekunden",
+      "video_p": "Vom Stapeln der ersten Lagen bis zum Vergleich der Varianten und dem Export des Musters — der ganze Ablauf.",
+      "video_fallback": "Ihr Browser unterstützt kein eingebettetes Video.",
+      "track_label": "Deutsch",
+      "fc6": "Screenshot: Hilfe-Tab — 3D-Szene",
+      "alt_help3d": "Screenshot der 3D-Szene im Hilfe-Tab",
+      "fc7": "Screenshot: Schrägschnitt + Zusammenbau"
     },
     "fr": {
       "title": "Damascus Maker — Concevoir et prévisualiser des motifs damassés (iOS)",
-      "description": "Damascus Maker est une app iPhone/iPad hors ligne pour concevoir des recettes de motifs damassés avec rendu, comparer des variantes, les enregistrer dans une bibliothèque locale, exporter des PNG et consulter des tables de trempe.",
+      "description": "Damascus Maker est une app iPhone/iPad hors ligne pour concevoir des recettes de motifs damassés avec aperçu en direct, comparer des variantes côte à côte, les enregistrer dans une bibliothèque locale, exporter des PNG, apprendre chaque étape de forge en 3D interactive et consulter des tables de trempe.",
       "og_title": "Damascus Maker",
       "og_description": "Concevez et prévisualisez des motifs damassés. Comparez des variantes, appliquez des modifications, enregistrez dans une bibliothèque et exportez des PNG — hors ligne d'abord.",
       "app_description": "Concevez et prévisualisez des motifs damassés. Comparez des variantes, appliquez des modifications, enregistrez dans une bibliothèque et exportez des PNG — hors ligne d'abord.",
@@ -173,7 +191,7 @@
       "badge": "Hors ligne • Sans compte • Sans pub",
       "kicker2": "Conception de motifs pour forgerons de lames",
       "h1": "Concevez des motifs damassés. Prévisualisez des variantes. Exportez des PNG propres.",
-      "lead": "Damascus Maker est un outil de conception de motifs qui vous aide à créer et à affiner des « recettes » de motifs damassés avec rendu visuel. Construisez une recette étape par étape, comparez plusieurs variantes, appliquez la meilleure dans votre conception, enregistrez-la dans une bibliothèque locale et exportez/ partagez un PNG de haute qualité.",
+      "lead": "Damascus Maker est un outil de conception de motifs qui vous aide à créer et à affiner des « recettes » de motifs damassés avec rendu visuel. Construisez une recette étape par étape, comparez plusieurs variantes, appliquez la meilleure dans votre conception, enregistrez-la dans une bibliothèque locale et exportez/ partagez un PNG de haute qualité. Nouveau en 1.1.0 : un onglet Aide qui détaille chaque étape de forge avec des scènes 3D interactives.",
       "cta_store": "Voir sur l'App Store",
       "cta_workflow": "Voir le flux de travail",
       "cta_contact": "Contacter l'assistance",
@@ -225,11 +243,20 @@
       "p_download": "Installer sur iPhone ou iPad.",
       "cta_open": "Ouvrir l'App Store",
       "cta_privacy": "Confidentialité",
-      "cta_home": "Accueil du site"
+      "cta_home": "Accueil du site",
+      "f7t": "Apprenez le métier en 3D",
+      "f7d": "Nouveau : l'onglet Aide détaille chaque étape de forge avec des scènes 3D interactives — faites glisser pour tourner, pincez pour zoomer.",
+      "video_h2": "Damascus Maker en 70 secondes",
+      "video_p": "De l'empilement des premières couches à la comparaison des variantes et à l'export du motif — le parcours complet.",
+      "video_fallback": "Votre navigateur ne prend pas en charge la vidéo intégrée.",
+      "track_label": "Français",
+      "fc6": "Capture d'écran : onglet Aide — scène 3D",
+      "alt_help3d": "Capture d'écran de la scène 3D de l'onglet Aide",
+      "fc7": "Capture d'écran : coupe en biais + assemblage"
     },
     "es": {
       "title": "Damascus Maker — Diseña y previsualiza patrones de Damasco (iOS)",
-      "description": "Damascus Maker es una app offline para iPhone/iPad para diseñar recetas de patrones estilo Damasco con vistas previas renderizadas, comparar variantes, guardarlas en una biblioteca local, exportar PNG y consultar tablas de temple.",
+      "description": "Damascus Maker es una app offline para iPhone/iPad para diseñar recetas de patrones estilo Damasco con vistas previas en vivo, comparar variantes lado a lado, guardarlas en una biblioteca local, exportar PNG, aprender cada paso de la forja en 3D interactivo y consultar tablas de temple.",
       "og_title": "Damascus Maker",
       "og_description": "Diseña y previsualiza patrones de Damasco. Compara variantes, aplica cambios, guarda en una biblioteca y exporta PNG — primero sin conexión.",
       "app_description": "Diseña y previsualiza patrones de Damasco. Compara variantes, aplica cambios, guarda en una biblioteca y exporta PNG — primero sin conexión.",
@@ -244,7 +271,7 @@
       "badge": "Sin conexión • Sin cuenta • Sin anuncios",
       "kicker2": "Diseño de patrones para cuchilleros y herreros",
       "h1": "Diseña patrones de Damasco. Previsualiza variantes. Exporta PNG limpios.",
-      "lead": "Damascus Maker es una herramienta de diseño de patrones que te ayuda a crear y afinar «recetas» de patrones estilo Damasco con vistas previas renderizadas. Construye una receta paso a paso, compara varias variantes, aplica la mejor al diseño, guárdala en una biblioteca local y exporta o comparte un PNG de alta calidad.",
+      "lead": "Damascus Maker es una herramienta de diseño de patrones que te ayuda a crear y afinar «recetas» de patrones estilo Damasco con vistas previas renderizadas. Construye una receta paso a paso, compara varias variantes, aplica la mejor al diseño, guárdala en una biblioteca local y exporta o comparte un PNG de alta calidad. Nuevo en 1.1.0: una pestaña de Ayuda que recorre cada paso de la forja con escenas 3D interactivas.",
       "cta_store": "Ver en el App Store",
       "cta_workflow": "Ver el flujo de trabajo",
       "cta_contact": "Contactar con soporte",
@@ -296,11 +323,20 @@
       "p_download": "Instalar en iPhone o iPad.",
       "cta_open": "Abrir App Store",
       "cta_privacy": "Privacidad",
-      "cta_home": "Inicio del sitio"
+      "cta_home": "Inicio del sitio",
+      "f7t": "Aprende el oficio en 3D",
+      "f7d": "Nuevo: la pestaña de Ayuda recorre cada paso de la forja con escenas 3D interactivas — arrastra para girar, pellizca para hacer zoom.",
+      "video_h2": "Damascus Maker en 70 segundos",
+      "video_p": "Desde apilar las primeras capas hasta comparar variantes y exportar el patrón — el flujo completo.",
+      "video_fallback": "Tu navegador no admite vídeo incrustado.",
+      "track_label": "Español",
+      "fc6": "Captura: pestaña de Ayuda — escena 3D",
+      "alt_help3d": "Captura de la escena 3D de la pestaña de Ayuda",
+      "fc7": "Captura: corte en ángulo + ensamblaje"
     },
     "ar": {
       "title": "Damascus Maker — صمّم أنماطاً دمشقية وعاينها (iOS)",
-      "description": "Damascus Maker تطبيق دون اتصال لآيفون/آيباد لتصميم وصفات أنماط بأسلوب دمشقي مع معاينات مرسومة، ومقارنة البدائل، وحفظها في مكتبة محلية، وتصدير PNG، ومراجعة جداول التلطيف.",
+      "description": "Damascus Maker تطبيق دون اتصال لآيفون/آيباد لتصميم وصفات أنماط بأسلوب دمشقي مع معاينات حية، ومقارنة البدائل جنبًا إلى جنب، وحفظها في مكتبة محلية، وتصدير PNG، وتعلّم كل خطوة من خطوات صناعة الشفرة في ثلاثة أبعاد تفاعلية، ومراجعة جداول التلطيف.",
       "og_title": "Damascus Maker",
       "og_description": "صمّم الأنماط الدمشقية وعاينها. قارن البدائل، طبّق التعديلات، احفظ في مكتبة، وصدّر صور PNG — دون اتصال أولاً.",
       "app_description": "صمّم الأنماط الدمشقية وعاينها. قارن البدائل، طبّق التعديلات، احفظ في مكتبة، وصدّر صور PNG — دون اتصال أولاً.",
@@ -315,7 +351,7 @@
       "badge": "دون اتصال • بلا حساب • بلا إعلانات",
       "kicker2": "تصميم الأنماط لصانعي الشفرات",
       "h1": "صمّم الأنماط الدمشقية. عاين البدائل. صدّر صور PNG نظيفة.",
-      "lead": "Damascus Maker أداة لتصميم الأنماط تساعدك على إنشاء «وصفات» للأنماط الدمشقية وتحسينها مع معاينات مرسومة. ابنِ الوصفة خطوة بخطوة، قارن عدة بدائل، طبّق الأفضل مرة أخرى إلى التصميم، احفظه في مكتبة محلية، وصدّر أو شارك صورة PNG عالية الجودة.",
+      "lead": "Damascus Maker أداة لتصميم الأنماط تساعدك على إنشاء «وصفات» للأنماط الدمشقية وتحسينها مع معاينات مرسومة. ابنِ الوصفة خطوة بخطوة، قارن عدة بدائل، طبّق الأفضل مرة أخرى إلى التصميم، احفظه في مكتبة محلية، وصدّر أو شارك صورة PNG عالية الجودة. جديد في 1.1.0: تبويب مساعدة يستعرض كل خطوة من خطوات صناعة الشفرة بمشاهد ثلاثية الأبعاد تفاعلية.",
       "cta_store": "شاهده على App Store",
       "cta_workflow": "شاهد سير العمل",
       "cta_contact": "اتصل بالدعم",
@@ -367,11 +403,20 @@
       "p_download": "ثبّته على آيفون أو آيباد.",
       "cta_open": "افتح App Store",
       "cta_privacy": "الخصوصية",
-      "cta_home": "الصفحة الرئيسية"
+      "cta_home": "الصفحة الرئيسية",
+      "f7t": "تعلّم الصنعة في ثلاثة أبعاد",
+      "f7d": "جديد: تبويب المساعدة يستعرض كل خطوة من خطوات صناعة الشفرة بمشاهد ثلاثية الأبعاد تفاعلية — اسحب للتدوير وقرّب بإصبعين.",
+      "video_h2": "شاهد Damascus Maker في 70 ثانية",
+      "video_p": "من رصّ الطبقات الأولى إلى مقارنة البدائل وتصدير النمط — المسار كاملًا.",
+      "video_fallback": "متصفحك لا يدعم الفيديو المدمج.",
+      "track_label": "العربية",
+      "fc6": "لقطة شاشة: تبويب المساعدة — مشهد ثلاثي الأبعاد",
+      "alt_help3d": "لقطة شاشة لمشهد ثلاثي الأبعاد في تبويب المساعدة",
+      "fc7": "لقطة شاشة: القطع المائل + التجميع"
     },
     "ja": {
       "title": "Damascus Maker — ダマスカス模様のデザインとプレビュー（iOS）",
-      "description": "Damascus Maker は、ダマスカス風模様のレシピをレンダリング付きプレビューでデザインできるオフライン版 iPhone/iPad アプリです。バリエーションの比較、ローカルライブラリへの保存、PNG 書き出し、焼入れ表の参照に対応。",
+      "description": "Damascus Maker は、ダマスカス風模様のレシピをライブプレビューでデザインできる オフライン版 iPhone/iPad アプリです。バリエーションの比較、ローカルライブラリへの 保存、PNG 書き出し、3D で学ぶ鍛造ステップ解説、焼入れ表の参照に対応。",
       "og_title": "Damascus Maker",
       "og_description": "ダマスカス模様をデザインしてプレビュー。バリエーションを比較し、編集を反映してライブラリに保存、PNG を書き出し — オフライン ファースト。",
       "app_description": "ダマスカス模様をデザインしてプレビュー。バリエーションを比較し、編集を反映してライブラリに保存、PNG を書き出し — オフライン ファースト。",
@@ -386,7 +431,7 @@
       "badge": "オフライン • アカウント不要 • 広告なし",
       "kicker2": "刀鍛冶のための模様デザイン",
       "h1": "ダマスカス模様をデザイン。バリエーションをプレビュー。きれいな PNG を書き出し。",
-      "lead": "Damascus Maker は、レンダリング付きプレビューでダマスカス風模様の「レシピ」を作成・推敲できる模様デザインツールです。レシピを一歩ずつ組み立て、複数のバリエーションを比較し、最良のものをデザインに反映。ローカルライブラリに保存して、高品質な PNG を書き出せます。",
+      "lead": "Damascus Maker は、レンダリング付きプレビューでダマスカス風模様の「レシピ」を作成・推敲できる模様デザインツールです。レシピを一歩ずつ組み立て、複数のバリエーションを比較し、最良のものをデザインに反映。ローカルライブラリに保存して、高品質な PNG を書き出せます。 1.1.0 の新機能：鍛造の各ステップをインタラクティブな 3D シーンで解説する ヘルプタブを追加。",
       "cta_store": "App Store で見る",
       "cta_workflow": "ワークフローを見る",
       "cta_contact": "サポートに連絡",
@@ -438,11 +483,20 @@
       "p_download": "iPhone または iPad にインストールできます。",
       "cta_open": "App Store を開く",
       "cta_privacy": "プライバシー",
-      "cta_home": "サイトホーム"
+      "cta_home": "サイトホーム",
+      "f7t": "3D で工程を学ぶ",
+      "f7d": "新機能：ヘルプタブで鍛造の各ステップをインタラクティブな 3D シーンで解説。ドラッグで回転、ピンチでズームできます。",
+      "video_h2": "70 秒で見る Damascus Maker",
+      "video_p": "最初の層を重ねるところから、バリエーションの比較、模様の書き出しまでの流れです。",
+      "video_fallback": "お使いのブラウザーは埋め込み動画に対応していません。",
+      "track_label": "日本語",
+      "fc6": "スクリーンショット：ヘルプタブ — 3D シーン",
+      "alt_help3d": "ヘルプタブの 3D シーンのスクリーンショット",
+      "fc7": "スクリーンショット：斜め切断 + 組み立て"
     },
     "ko": {
       "title": "Damascus Maker — 다마스커스 패턴 디자인 및 미리보기 (iOS)",
-      "description": "Damascus Maker은 렌더링된 미리보기로 다마스커스 스타일 패턴 레시피를 디자인하는 오프라인 iPhone/iPad 앱입니다. 변형 비교, 로컬 라이브러리 저장, PNG 내보내기, 담금질 표 참조를 지원합니다.",
+      "description": "Damascus Maker은 라이브 미리보기로 다마스커스 스타일 패턴 레시피를 디자인하는 오프라인 iPhone/iPad 앱입니다. 변형 비교, 로컬 라이브러리 저장, PNG 내보내기, 3D 단계별 단조 해설, 담금질 표 참조를 지원합니다.",
       "og_title": "Damascus Maker",
       "og_description": "다마스커스 패턴을 디자인하고 미리 보세요. 변형을 비교하고, 편집을 적용하고, 라이브러리에 저장하고, PNG를 내보내세요 — 오프라인 우선.",
       "app_description": "다마스커스 패턴을 디자인하고 미리 보세요. 변형을 비교하고, 편집을 적용하고, 라이브러리에 저장하고, PNG를 내보내세요 — 오프라인 우선.",
@@ -457,7 +511,7 @@
       "badge": "오프라인 • 계정 없음 • 광고 없음",
       "kicker2": "칼 제작자를 위한 패턴 디자인",
       "h1": "다마스커스 패턴을 디자인하고, 변형을 미리 보고, 깔끔한 PNG를 내보내세요.",
-      "lead": "Damascus Maker은 렌더링된 미리보기로 다마스커스 스타일 패턴 “레시피”를 만들고 다듬는 패턴 디자인 도구입니다. 레시피를 한 단계씩 쌓고, 여러 변형을 비교하고, 가장 좋은 것을 디자인에 반영하고, 로컬 라이브러리에 저장한 뒤 고화질 PNG를 내보내 공유할 수 있습니다.",
+      "lead": "Damascus Maker은 렌더링된 미리보기로 다마스커스 스타일 패턴 “레시피”를 만들고 다듬는 패턴 디자인 도구입니다. 레시피를 한 단계씩 쌓고, 여러 변형을 비교하고, 가장 좋은 것을 디자인에 반영하고, 로컬 라이브러리에 저장한 뒤 고화질 PNG를 내보내 공유할 수 있습니다. 1.1.0의 새 기능: 단조의 각 단계를 인터랙티브 3D 장면으로 설명하는 도움말 탭이 추가되었습니다.",
       "cta_store": "App Store에서 보기",
       "cta_workflow": "작업 흐름 보기",
       "cta_contact": "지원팀에 문의",
@@ -509,7 +563,134 @@
       "p_download": "iPhone 또는 iPad에 설치하세요.",
       "cta_open": "App Store 열기",
       "cta_privacy": "개인정보",
-      "cta_home": "사이트 홈"
+      "cta_home": "사이트 홈",
+      "f7t": "3D로 기술 배우기",
+      "f7d": "새 기능: 도움말 탭에서 단조의 각 단계를 인터랙티브 3D 장면으로 설명합니다 — 드래그로 회전, 핀치로 확대/축소.",
+      "video_h2": "70초로 보는 Damascus Maker",
+      "video_p": "첫 층 쌓기부터 변형 비교, 패턴 내보내기까지의 전체 흐름입니다.",
+      "video_fallback": "브라우저에서 임베디드 동영상을 지원하지 않습니다.",
+      "track_label": "한국어",
+      "fc6": "스크린샷: 도움말 탭 — 3D 장면",
+      "alt_help3d": "도움말 탭 3D 장면 스크린샷",
+      "fc7": "스크린샷: 비스듬한 절단 + 조립"
     }
+  },
+  "asset_dir": "damascus-maker/assets",
+  "caption_cues": [
+    [
+      "00:00:00.000",
+      "00:00:08.000"
+    ],
+    [
+      "00:00:08.000",
+      "00:00:16.000"
+    ],
+    [
+      "00:00:16.000",
+      "00:00:24.000"
+    ],
+    [
+      "00:00:24.000",
+      "00:00:32.000"
+    ],
+    [
+      "00:00:32.000",
+      "00:00:40.000"
+    ],
+    [
+      "00:00:40.000",
+      "00:00:48.000"
+    ],
+    [
+      "00:00:48.000",
+      "00:00:56.000"
+    ],
+    [
+      "00:00:56.000",
+      "00:01:04.000"
+    ],
+    [
+      "00:01:04.000",
+      "00:01:10.000"
+    ]
+  ],
+  "captions": {
+    "en": [
+      "Stack your layers — set width, thickness and layer count.",
+      "Fold and stack — the pattern preview updates live.",
+      "Cut at an angle, pick the sections, assemble.",
+      "Browse variants side by side — apply the best one.",
+      "Save recipes with thumbnails to your local library.",
+      "New in 1.1.0 — a Help tab with interactive 3D scenes.",
+      "See how each forging step works in 3D.",
+      "Angled cut and assemble, explained in 3D.",
+      "Damascus Maker — offline, no account, no ads."
+    ],
+    "de": [
+      "Staple deine Lagen — Breite, Dicke und Lagenzahl einstellen.",
+      "Falten und stapeln — die Mustervorschau aktualisiert sich live.",
+      "Im Winkel schneiden, Abschnitte wählen, zusammensetzen.",
+      "Varianten nebeneinander vergleichen — die beste übernehmen.",
+      "Rezepte mit Vorschaubildern in deiner lokalen Bibliothek speichern.",
+      "Neu in 1.1.0 — ein Hilfe-Tab mit interaktiven 3D-Szenen.",
+      "Sieh in 3D, wie jeder Schmiedeschritt funktioniert.",
+      "Schrägschnitt und Zusammenbau, in 3D erklärt.",
+      "Damascus Maker — offline, ohne Konto, ohne Werbung."
+    ],
+    "fr": [
+      "Empilez vos couches — réglez largeur, épaisseur et nombre de couches.",
+      "Pliez et empilez — l'aperçu du motif se met à jour en direct.",
+      "Coupez en biais, choisissez les sections, assemblez.",
+      "Comparez les variantes côte à côte — appliquez la meilleure.",
+      "Enregistrez vos recettes avec miniatures dans votre bibliothèque locale.",
+      "Nouveau en 1.1.0 — un onglet Aide avec des scènes 3D interactives.",
+      "Voyez en 3D comment chaque étape de forge fonctionne.",
+      "Coupe en biais et assemblage, expliqués en 3D.",
+      "Damascus Maker — hors ligne, sans compte, sans pub."
+    ],
+    "es": [
+      "Apila tus capas — ajusta ancho, grosor y número de capas.",
+      "Pliega y apila — la vista previa del patrón se actualiza en vivo.",
+      "Corta en ángulo, elige las secciones y ensambla.",
+      "Compara variantes lado a lado — aplica la mejor.",
+      "Guarda recetas con miniaturas en tu biblioteca local.",
+      "Nuevo en 1.1.0 — una pestaña de Ayuda con escenas 3D interactivas.",
+      "Mira en 3D cómo funciona cada paso de la forja.",
+      "Corte en ángulo y ensamblaje, explicados en 3D.",
+      "Damascus Maker — sin conexión, sin cuenta, sin anuncios."
+    ],
+    "ar": [
+      "رصّ طبقاتك — اضبط العرض والسماكة وعدد الطبقات.",
+      "اطوِ ورصّ — تتحدّث معاينة النمط مباشرة.",
+      "اقطع بزاوية، اختر المقاطع، جمّعها.",
+      "قارن البدائل جنبًا إلى جنب — طبّق الأفضل.",
+      "احفظ الوصفات مع صور مصغّرة في مكتبتك المحلية.",
+      "جديد في 1.1.0 — تبويب مساعدة بمشاهد ثلاثية الأبعاد تفاعلية.",
+      "شاهد في ثلاثة أبعاد كيف يجري كل خطوة من خطوات صناعة الشفرة.",
+      "القطع المائل والتجميع، مشروحة في ثلاثة أبعاد.",
+      "Damascus Maker — دون اتصال، بلا حساب، بلا إعلانات."
+    ],
+    "ja": [
+      "層を重ねる — 幅・厚み・枚数を設定します。",
+      "折り返して重ねる — 模様のプレビューがリアルタイムで更新されます。",
+      "斜めに切断し、区画を選んで組み合わせます。",
+      "バリエーションを並べて比較 — 最良のものを反映します。",
+      "サムネイル付きでレシピをローカルライブラリに保存します。",
+      "1.1.0 の新機能 — インタラクティブな 3D シーンのヘルプタブ。",
+      "鍛造の各ステップが 3D でどう動くかを見られます。",
+      "斜め切断と組み立てを 3D で解説。",
+      "Damascus Maker — オフライン、アカウント不要、広告なし。"
+    ],
+    "ko": [
+      "층을 쌓으세요 — 폭, 두께, 층 수를 설정합니다.",
+      "접어서 쌓기 — 패턴 미리보기가 실시간으로 업데이트됩니다.",
+      "비스듬히 잘라 구간을 고르고 조립합니다.",
+      "변형을 나란히 비교 — 가장 좋은 것을 적용하세요.",
+      "썸네일과 함께 레시피를 로컬 라이브러리에 저장합니다.",
+      "1.1.0의 새 기능 — 인터랙티브 3D 장면이 있는 도움말 탭.",
+      "단조의 각 단계가 3D에서 어떻게 작동하는지 확인하세요.",
+      "비스듬한 절단과 조립을 3D로 설명합니다.",
+      "Damascus Maker — 오프라인, 계정 없음, 광고 없음."
+    ]
   }
 }
